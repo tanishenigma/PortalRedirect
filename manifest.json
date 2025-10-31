@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Disable Captive Portal Redirect",
+  "version": "1.0",
+  "description": "Prevents the Sophos page from redirecting.",
+  "content_scripts": [
+    {
+      "matches": ["http://172.16.73.12:8090/httpclient.html"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
